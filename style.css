@@ -1,0 +1,251 @@
+/* Estilos generales */
+body {
+    font-family: 'Roboto', sans-serif; 
+    background-color: #0c0c0c; /* Fondo más oscuro */
+    color: #b0b0b0;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+/* Barra de navegación (Header) */
+header {
+    background-color: #1a1a1a; /* Más oscura que antes */
+    border-bottom: 1px solid #363636;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.header-left .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    margin-right: 3cm; /* Espacio de 3cm */
+}
+
+.header-left .nav-links a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px 15px;
+    transition: color 0.2s;
+}
+
+.header-left .nav-links a:hover {
+    color: white;
+}
+
+.header-left .nav-links a:nth-child(1) {
+    margin-right: 3cm;
+}
+
+.header-left .nav-links a:nth-child(2) {
+    margin-right: 3cm;
+}
+
+.header-left .nav-links a:nth-child(3) {
+    margin-right: 4cm;
+}
+
+.header-center {
+    flex-grow: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 50px; 
+}
+
+.search-bar {
+    background-color: #2b2b2b;
+    border-radius: 20px;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    width: 450px;
+}
+
+.search-bar i {
+    color: #b0b0b0;
+    margin-right: 10px;
+}
+
+.search-bar input {
+    border: none;
+    background: none;
+    color: white;
+    outline: none;
+    width: 100%;
+}
+
+.search-bar input::placeholder {
+    color: #b0b0b0;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-right a {
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    border: 1px solid #363636;
+}
+
+.header-right .register-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+}
+
+.header-right .login-btn {
+    background-color: #3b3b3b;
+    color: white;
+    font-weight: bold;
+    border: 1px solid #5a5a5a;
+}
+
+/* Contenedor principal del formulario */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 10vh;
+}
+
+.login-box {
+    background-color: #212121; 
+    padding: 25px 20px;
+    border-radius: 0; /* Esquinas cuadradas */
+    width: 400px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: white;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #3b3b3b;
+    color: white;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.input-group input::placeholder {
+    color: #b0b0b0;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    text-decoration: none;
+    display: inline-block;
+    box-sizing: border-box;
+}
+
+.btn-primary {
+    background-color: #3b3b3b; 
+    color: white;
+    transition: background-color 0.2s;
+    border: 1px solid #5a5a5a; 
+}
+
+.btn-primary:hover {
+    background-color: #4a4a4a;
+}
+
+.btn-secondary {
+    background-color: #3b3b3b;
+    color: #d1d1d1;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+    border-radius: 10px;
+}
+
+.btn-secondary:hover {
+    background-color: #4a4a4a;
+}
+
+.text-link {
+    display: block;
+    margin-top: 12px;
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+.register-text {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #b0b0b0;
+}
+
+.register-text a {
+    color: #b0b0b0;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+/* Pie de página (Footer) */
+footer {
+    background-color: #1a1a1a;
+    border-top: 1px solid #363636;
+    padding: 20px;
+    font-size: 12px;
+    color: #555;
+    text-align: center;
+}
+
+.footer-links a {
+    color: #555;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #888;
+}
+
+.copyright {
+    margin-top: 10px;
+}
